@@ -1,0 +1,1 @@
+Follow the [shared project instructions](../AGENTS.md). Read onboarding and the branching strategy. Run documented checks and report results. Follow the pilot branch rules and require independent PR review. Never expose secrets, bypass checks, merge autonomously or perform privileged deployments.
